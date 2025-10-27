@@ -12,8 +12,9 @@ public class spawnthienthach : MonoBehaviour
     private bool timestop = false;
     private float i; // đếm thời gian để spawn thiên thạch siêu bự
 
-    // ⚡ Biến static giúp tăng số lượng thiên thạch mỗi khi Boss (thiên thạch bự) bị tiêu diệt
-    public static int heSoTangSoLuong = 0;
+    [Header("Tăng độ khó")]
+    public static int heSoTangSoLuong = 1;  // hệ số tăng số lượng thiên thạch
+    public int maxSpawnPerWave = 6;        // giới hạn tối đa thiên thạch mỗi đợt
 
     void Awake()
     {
@@ -22,7 +23,7 @@ public class spawnthienthach : MonoBehaviour
 
     void Update()
     {
-        // Nếu đang tạm dừng (boss chưa bị phá hủy) thì không spawn
+        // Nếu đang tạm dừng (Boss đang còn sống) thì không spawn
         if (timestop) return;
 
         timer += Time.deltaTime;
@@ -33,8 +34,8 @@ public class spawnthienthach : MonoBehaviour
         {
             timer = 0f;
 
-            // Số lượng thiên thạch cần spawn = 1 + hệ số tăng
-            int soLuongSpawn = 1 + heSoTangSoLuong;
+            // Số lượng thiên thạch = 1 + hệ số tăng
+            int soLuongSpawn = Mathf.Clamp(0 + heSoTangSoLuong, 1, maxSpawnPerWave);
 
             for (int j = 0; j < soLuongSpawn; j++)
             {
@@ -43,24 +44,25 @@ public class spawnthienthach : MonoBehaviour
                 Instantiate(gameObjects[randomIndex], spawnPosition, Quaternion.identity);
             }
 
-            Debug.Log($"🌠 Spawn {soLuongSpawn} thiên thạch!");
+            Debug.Log($"🌠 Spawn {soLuongSpawn} thiên thạch nhỏ (x{heSoTangSoLuong})!");
 
-            // Sau 40 giây, xuất hiện thiên thạch siêu bự
+            // Sau 40 giây → spawn thiên thạch siêu bự
             if (i >= 40f)
             {
                 Vector2 pos = new Vector2(0f, transform.position.y);
                 Instantiate(thienthachsieubu, pos, Quaternion.identity);
-                timestop = true;  // Tạm dừng spawn thiên thạch nhỏ
+                timestop = true;  // Tạm dừng spawn nhỏ
                 i = 0f;
                 Debug.Log("🚀 Thiên thạch siêu bự xuất hiện!");
             }
         }
     }
 
-    // Hàm được gọi từ script khác (ThienThachSieuBu) khi boss bị tiêu diệt
+    // ⚡ Hàm này được gọi từ thienthachdichuyen.cs khi Boss bị phá hủy
     public void Resumetime()
     {
         timestop = false;
-        Debug.Log("⏱️ Tiếp tục spawn thiên thạch!");
+        heSoTangSoLuong += 1; // ✅ Mỗi lần Boss bị phá → tăng thêm 1 thiên thạch mỗi đợt
+        Debug.Log($"⏱️ Tiếp tục spawn! Số lượng thiên thạch mỗi đợt tăng lên: {1 + heSoTangSoLuong}");
     }
 }

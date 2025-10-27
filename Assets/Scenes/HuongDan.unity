@@ -524,18 +524,37 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Game Instructions\nAchieve the highest score possible by collecting items
-    and defeating enemies.\n\n1. Movement\nUse either the WASD keys or the Arrow
-    keys on your keyboard to move your character:\n\nAction\tWASD Key\tArrow Key\nMove
-    Up\tW\t\u2191 Up Arrow\nMove Left\tA\t\u2190 Left Arrow\nMove Down\tS\t\u2193
-    Down Arrow\nMove Right\tD\t\u2192 Right Arrow\n\n2. Increase Score and Damage\nCollect
-    \"Stars\":\nEach star you collect increases your score.\nCollecting stars also
-    boosts your bullet damage, making it easier to defeat enemies.\n\n3. Gameplay
-    Strategy\n\nPrioritize Star Collection:\nFocus on gathering as many stars as
-    possible \u2014 this is the key to both raising your score and becoming stronger.\n\nMove
-    Smartly:\nMaster the WASD or Arrow controls to dodge obstacles and enemy bullets
-    while collecting stars.\n\nAim for High Scores:\nYour ultimate goal is to rack
-    up the highest score possible before the game ends."
+  m_text: "H\u01AF\u1EDANG D\u1EAAN CH\u01A0I GAME\n M\u1EE5c Ti\xEAu:\nC\u1ED1 g\u1EAFng
+    \u0111\u1EA1t \u0111i\u1EC3m s\u1ED1 cao nh\u1EA5t c\xF3 th\u1EC3 b\u1EB1ng c\xE1ch
+    thu th\u1EADp c\xE1c v\u1EADt ph\u1EA9m v\xE0 ti\xEAu di\u1EC7t k\u1EBB th\xF9.\n1.
+    Di Chuy\u1EC3n\nS\u1EED d\u1EE5ng c\xE1c ph\xEDm WASD ho\u1EB7c c\xE1c ph\xEDm
+    m\u0169i t\xEAn tr\xEAn b\xE0n ph\xEDm \u0111\u1EC3 \u0111i\u1EC1u khi\u1EC3n
+    nh\xE2n v\u1EADt:\n\u0110i l\xEAn W\t        \u2191 M\u0169i t\xEAn l\xEAn\n\u0110i
+    sang tr\xE1i A\t\u2190 M\u0169i t\xEAn tr\xE1i\n\u0110i xu\u1ED1ng S\t\u2193
+    M\u0169i t\xEAn xu\u1ED1ng\n\u0110i sang ph\u1EA3i D\t\u2192 M\u0169i t\xEAn
+    ph\u1EA3i\n\n2. T\u1EA5n C\xF4ng & T\u0103ng S\xE1t Th\u01B0\u01A1ng\n B\u1EAFn
+    \u0110\u1EA1n\nPhi thuy\u1EC1n c\u1EE7a b\u1EA1n s\u1EBD t\u1EF1 \u0111\u1ED9ng
+    b\u1EAFn \u0111\u1EA1n \u0111\u1EC3 ti\xEAu di\u1EC7t thi\xEAn th\u1EA1ch.\nNgo\xE0i
+    ra, khi b\u1EA1n nh\u1EA5n ph\xEDm SPACE (ph\xEDm c\xE1ch), phi thuy\u1EC1n s\u1EBD
+    b\u1EAFn th\xEAm m\u1ED9t vi\xEAn \u0111\u1EA1n \u0111\u1EB7c bi\u1EC7t.\nVi\xEAn
+    \u0111\u1EA1n \u0111\u1EB7c bi\u1EC7t n\xE0y t\u0103ng l\u01B0\u1EE3ng s\xE1t
+    th\u01B0\u01A1ng (damage), gi\xFAp b\u1EA1n ti\xEAu di\u1EC7t thi\xEAn th\u1EA1ch
+    nhanh h\u01A1n.\n\n Thu Th\u1EADp \"Sao\"\nM\u1ED7i khi b\u1EA1n \u0103n \u0111\u01B0\u1EE3c
+    m\u1ED9t ng\xF4i sao, b\u1EA1n s\u1EBD t\u0103ng \u0111i\u1EC3m s\u1ED1.\n\u0110\u1ED3ng
+    th\u1EDDi, s\xE1t th\u01B0\u01A1ng c\u1EE7a \u0111\u1EA1n c\u0169ng s\u1EBD \u0111\u01B0\u1EE3c
+    t\u0103ng l\xEAn, gi\xFAp b\u1EA1n ng\xE0y c\xE0ng m\u1EA1nh h\u01A1n.\n\n3.
+    Chi\u1EBFn L\u01B0\u1EE3c Ch\u01A1i\nH\xE3y c\u1ED1 g\u1EAFng thu th\u1EADp c\xE0ng
+    nhi\u1EC1u sao c\xE0ng t\u1ED1t,  gi\xFAp b\u1EA1n v\u1EEBa t\u0103ng \u0111i\u1EC3m
+    v\u1EEBa n\xE2ng cao s\u1EE9c m\u1EA1nh t\u1EA5n c\xF4ng.\nNh\u1EA5n Space v\xE0o
+    nh\u1EEFng th\u1EDDi \u0111i\u1EC3m quan tr\u1ECDng, ch\u1EB3ng h\u1EA1n khi
+    c\xF3 nhi\u1EC1u thi\xEAn th\u1EA1ch l\u1EDBn ho\u1EB7c boss xu\u1EA5t hi\u1EC7n.\n\n4.
+    Thi\xEAn Th\u1EA1ch B\u1EF1 N\u1ED5 Tung\nM\u1ED7i khi thi\xEAn th\u1EA1ch si\xEAu
+    b\u1EF1 (Boss) b\u1ECB ph\xE1 h\u1EE7y, s\u1ED1 l\u01B0\u1EE3ng thi\xEAn th\u1EA1ch
+    nh\u1ECF r\u01A1i xu\u1ED1ng s\u1EBD t\u0103ng l\xEAn trong c\xE1c \u0111\u1EE3t
+    sau.\n\n5. M\u1EE5c Ti\xEAu Cu\u1ED1i C\xF9ng\nT\xEDch l\u0169y th\u1EADt nhi\u1EC1u
+    \u0111i\u1EC3m, v\u01B0\u1EE3t qua k\u1EF7 l\u1EE5c c\u1EE7a ch\xEDnh m\xECnh
+    v\xE0 tr\u1EDF th\xE0nh phi c\xF4ng c\xF3 \u0111i\u1EC3m cao nh\u1EA5t v\u0169
+    tr\u1EE5!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -568,7 +587,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535

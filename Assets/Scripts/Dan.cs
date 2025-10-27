@@ -3,8 +3,8 @@
 public class Dan : MonoBehaviour
 {
     [Header("Cấu hình đạn")]
-    public float speed = 15f;       // tốc độ bay của đạn
-    public bool x3dame = false;    // nếu true thì đạn gây 3x damage
+    public float speed = 20f;       // tốc độ bay của đạn
+    public bool x2dame = false;    // nếu true thì đạn gây 3x damage
 
     private Rigidbody2D rb;
     private PlayerController player;
@@ -47,9 +47,9 @@ public class Dan : MonoBehaviour
                 float dame = player.damehientai;
 
                 // Nếu đạn x3 damage thì nhân 3
-                if (x3dame)
+                if (x2dame)
                 {
-                    dame *= 3;
+                    dame *= 2;
                 }
 
                 // Gây sát thương cho enemy
