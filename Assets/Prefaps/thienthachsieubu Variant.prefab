@@ -33,7 +33,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.25}
   m_AnchorMax: {x: 1, y: 0.75}
-  m_AnchoredPosition: {x: 12.02, y: -2.48}
+  m_AnchoredPosition: {x: 12.02002, y: -2.4799995}
   m_SizeDelta: {x: 24.04, y: 11.55}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &3954751842454120778
@@ -73,8 +73,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0.008984327, y: 0.09933972}
-  m_SizeDelta: {x: 10, y: 10}
+  m_AnchoredPosition: {x: 0.1063, y: -0.0472}
+  m_SizeDelta: {x: 70.5355, y: 29.1871}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &8385607419509889212
 Canvas:
@@ -257,8 +257,8 @@ Transform:
   m_GameObject: {fileID: 5802402177142667955}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.46273, y: 2.46096, z: 0}
-  m_LocalScale: {x: 11.382226, y: 5.0133157, z: 1}
+  m_LocalPosition: {x: -23.7071, y: 13.7581, z: 0}
+  m_LocalScale: {x: 2.1157846, y: 1.0770583, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6948821308198438623}
@@ -284,8 +284,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -307,16 +305,15 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300018, guid: 1bd6c74c058d5f143a391104c445e845, type: 3}
+  m_Sprite: {fileID: 6531094317073807150, guid: 972f2556737ccb94eb6cefe10f9cf2af, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.34, y: 1.16}
+  m_Size: {x: 5.75, y: 5.74}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -346,13 +343,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5da7072194facb947974dc1f9ae3bd0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::thienthachdichuyen
+  huongRoi: {x: 0, y: -1}
   thienthach: {fileID: 5802402177142667955}
   speed: 0.5
   thanhMau: {fileID: 2547926220523854016}
   thanhmauhientai: 0
   thanhmauToiDa: 1000
   dame: 100
-  maucongthem: 1000
 --- !u!50 &3622799203157686183
 Rigidbody2D:
   serializedVersion: 5
@@ -418,8 +415,8 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.34, y: 1.16}
-    newSize: {x: 1.34, y: 1.16}
+    oldSize: {x: 5.75, y: 5.74}
+    newSize: {x: 5.75, y: 5.74}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -436,7 +433,7 @@ PolygonCollider2D:
       - {x: -0.66999996, y: -0.04131508}
       - {x: -0.6728361, y: -0.098399}
       - {x: -0.52890044, y: -0.19283761}
-      - {x: -0.49187434, y: -0.3061016}
+      - {x: -2.6670055, y: 0.095841914}
       - {x: -0.45137802, y: -0.3581257}
       - {x: -0.34782773, y: -0.4134413}
       - {x: -0.33903742, y: -0.48068482}
@@ -447,7 +444,7 @@ PolygonCollider2D:
       - {x: 0.53863394, y: -0.26184267}
       - {x: 0.52852875, y: -0.1729743}
       - {x: 0.6763607, y: -0.08962618}
-      - {x: 0.67640823, y: 0.11996177}
+      - {x: 2.392005, y: 0.3496444}
   m_UseDelaunayMesh: 0
 --- !u!1 &9098253276363030776
 GameObject:
@@ -484,8 +481,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.19, y: -3.75}
-  m_SizeDelta: {x: 462.291, y: 10}
+  m_AnchoredPosition: {x: -0.56, y: -14.61}
+  m_SizeDelta: {x: 4198.619, y: 114.451}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &7699564196147799476
 MonoBehaviour:

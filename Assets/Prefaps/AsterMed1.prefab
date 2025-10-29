@@ -187,8 +187,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2.5, y: -3.45}
-  m_SizeDelta: {x: 100, y: 10}
+  m_AnchoredPosition: {x: -2.57384, y: -2.99993}
+  m_SizeDelta: {x: 67.32881, y: 5.59343}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &8244460152133883624
 MonoBehaviour:
@@ -283,8 +283,8 @@ Transform:
   m_GameObject: {fileID: 6747026704579016348}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.94273, y: -0.26904, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 1.37, y: -0.6175, z: 0}
+  m_LocalScale: {x: 2.5826294, y: 2.5842733, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 9142938624911936829}
@@ -310,8 +310,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -333,16 +331,15 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300014, guid: 1bd6c74c058d5f143a391104c445e845, type: 3}
+  m_Sprite: {fileID: 21300026, guid: 02acd4d4d8c50ed47a297b71a3493de9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.4, y: 1.16}
+  m_Size: {x: 0.54, y: 0.44}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -360,13 +357,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5da7072194facb947974dc1f9ae3bd0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::thienthachdichuyen
+  huongRoi: {x: 0, y: -1}
   thienthach: {fileID: 6747026704579016348}
   speed: 5
   thanhMau: {fileID: 6675030727909192024}
   thanhmauhientai: 0
   thanhmauToiDa: 50
   dame: 10
-  maucongthem: 50
 --- !u!50 &4526932666305836052
 Rigidbody2D:
   serializedVersion: 5
@@ -428,8 +425,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.014987707, y: 0.029976785}
-  m_Radius: 0.6250598
+  m_Offset: {x: 0.004629464, y: 0.0604205}
+  m_Radius: 0.3062812
 --- !u!1 &7614116001860669603
 GameObject:
   m_ObjectHideFlags: 0
@@ -464,8 +461,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 10, y: 0}
+  m_AnchoredPosition: {x: 1.05, y: 0}
+  m_SizeDelta: {x: -16.11, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6572547190857245653
 CanvasRenderer:
